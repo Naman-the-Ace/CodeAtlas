@@ -1,0 +1,1 @@
+from coderag.cli import main; main()
